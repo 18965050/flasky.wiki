@@ -55,3 +55,21 @@ data = s.loads(token)
 
 ## 角色
 这章主要讲了角色的加入
+
+## Profile
+这章主要讲了如果编辑和查看用户的Profile
+
+## blog
+这章主要演示了博客编写, 查看, 分页列表等功能
+sqlalchemy分页查询的一些属性:
+![sqlalchemy-pagination-attributes](attachment/img/4/sqlalchemy-pagination-attributes.png) 
+
+## follower
+这章主要讲解了给某个用户添加follower
+
+## comment
+这章主要介绍了如何给post添加评论,以及评论管理
+
+
+## 应用程序接口
+本章介绍了以RESTFul风格结合JSON格式的数据提供API接口
